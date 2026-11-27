@@ -23,7 +23,7 @@
       line-height: 1.7;
     }
     .container {
-      max-width: 820px;
+      max-width: 840px;
       margin: 2.5rem auto;
       padding: 0 1.25rem;
     }
@@ -80,22 +80,33 @@
       color: #431407;
     }
     section {
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.65rem;
     }
     section h2 {
       font-size: 1.15rem;
-      margin: 0 0 0.45rem;
+      margin: 0 0 0.5rem;
       color: var(--text);
     }
     p {
       margin: 0 0 0.75rem;
       color: var(--muted);
     }
+    ul {
+      margin: 0.35rem 0 0.75rem;
+      padding-left: 1.35rem;
+      color: var(--muted);
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    li strong {
+      color: var(--text);
+    }
     code {
       background: #f1f5f9;
       padding: 0.15rem 0.4rem;
       border-radius: 5px;
-      font-size: 0.9em;
+      font-size: 0.88em;
       color: #0f172a;
     }
     a { color: var(--accent); }
@@ -125,58 +136,88 @@
       </div>
 
       <h1>Privacy Policy — AliCheapest Pro</h1>
-      <p class="updated">Last Updated: 2026-11-27</p>
+      <p class="updated"><strong>Last Updated:</strong> November 28, 2026</p>
 
       <div class="ar-box" lang="ar" dir="rtl">
         <h2>ملخص الخصوصية (بالعربية)</h2>
-        <p>تحترم إضافة <strong>AliCheapest Pro</strong> خصوصيتك بالكامل. نحن لا نجمع أو نخزن أو نبيع أي بيانات شخصية أو سجل تصفح أو بيانات دفع. تتم مقارنة التشابه البصري وحفظ الإعدادات محليًا داخل متصفحك (<code>chrome.storage.local</code>). عند تفعيل واجهة مقارنة الأسعار الاختيارية، يتم إرسال معرّف المنتج وكلمات البحث والدولة/العملة المختارة فقط لجلب الأسعار وتكلفة الشحن، وقد تتضمن الروابط إحالة تسويقية (Affiliate) دون أي تكلفة إضافية عليك.</p>
+        <p>تحترم إضافة <strong>AliCheapest Pro</strong> خصوصيتك بالكامل. نحن لا نجمع أو نخزن أو نبيع أي بيانات شخصية أو سجل تصفح أو بيانات دفع. يتم حفظ الإعدادات وصور المقارنة المؤقتة محليًا على جهازك فقط (<code>chrome.storage.local</code> و<code>chrome.storage.session</code>)، وتُحذف بيانات البحث بالصورة تلقائيًا بعد 15 دقيقة أو فورًا عند الضغط على زر <strong>Clear / مسح</strong>. عند تفعيل واجهة المقارنة الاختيارية، يُرسل معرّف المنتج وكلمات البحث والدولة والعملة المختارة فقط دون أي معرّفات شخصية، وقد تتضمن الروابط إحالة تسويقية (Affiliate) دون أي تكلفة إضافية عليك.</p>
       </div>
 
-      <p>AliCheapest Pro ("the Extension") respects your privacy and is committed to protecting your information. This Privacy Policy explains how data is handled when you use AliCheapest Pro.</p>
+      <p>AliCheapest Pro ("the Extension") helps shoppers compare AliExpress product listings by real total cost (item price plus shipping fee) and visual similarity. This Privacy Policy explains exactly what data is processed, how it is stored, and how your privacy is protected.</p>
 
       <section>
         <h2>1. What Data We Collect and Process</h2>
-        <p>We do <strong>not</strong> collect, store, or sell personally identifiable information (PII), browsing history, account credentials, or payment information. Visual similarity comparisons are processed locally in your browser. If you enable the optional product comparison API, only the queried product ID, product keywords, and your selected destination country and currency are processed to retrieve comparison results.</p>
+        <p>AliCheapest Pro does <strong>not</strong> collect, store, or sell personally identifiable information (such as your name, email address, phone number, physical address, payment details, or account credentials) and does <strong>not</strong> track your general browsing history.</p>
+        <p>To provide its core features, the Extension processes only the following limited technical data:</p>
+        <ul>
+          <li><strong>Extension Preferences (stored locally):</strong> Your chosen scan batch size, background concurrency level, preferred AliExpress domain (<code>ar.aliexpress.com</code> or <code>www.aliexpress.com</code>), destination country code (e.g., <code>DZ</code>), currency code (e.g., <code>USD</code>), and optional comparison backend URL.</li>
+          <li><strong>Temporary Product Comparison Data (stored locally):</strong> When you initiate a "Find Cheaper" or right-click image search, the selected product image and reference total price are temporarily stored in your browser so visual similarity can be calculated locally on the resulting AliExpress search page.</li>
+          <li><strong>On-Page AliExpress Listing Data (processed locally):</strong> On AliExpress product and search pages (<code>aliexpress.com</code> / <code>aliexpress.us</code>), the Extension reads visible product titles, prices, available variants, shipping costs, and thumbnails (<code>alicdn.com</code>) solely to calculate total costs (<code>item price + shipping</code>) and visual similarity scores.</li>
+        </ul>
       </section>
 
       <section>
         <h2>2. How Data Is Stored</h2>
-        <p>User preferences and extension settings (such as destination country, preferred currency, and feature toggles) are stored locally in your browser via <code>chrome.storage.local</code>. AliCheapest Pro does not maintain external user accounts or store personal user data on remote servers.</p>
+        <ul>
+          <li>All extension settings and temporary visual-comparison reference images are stored <strong>exclusively on your device</strong> using Chrome's local storage (<code>chrome.storage.local</code> and <code>chrome.storage.session</code>).</li>
+          <li>We do <strong>not</strong> use <code>chrome.storage.sync</code>, external user accounts, login systems, or analytics/telemetry SDKs.</li>
+        </ul>
       </section>
 
       <section>
         <h2>3. How Data Is Used</h2>
-        <p>Processed data is used exclusively to provide the Extension's core functionality: calculating total landed prices (item price + shipping), performing local visual similarity matching, and displaying comparable AliExpress listings.</p>
+        <ul>
+          <li><strong>Total Price &amp; Shipping Sorting:</strong> Visible item prices, variant prices, and shipping costs on AliExpress pages are combined to rank listings from lowest to highest total cost.</li>
+          <li><strong>Local Visual Matching:</strong> Product thumbnails are compared directly inside your browser using local canvas image hashing and color histograms; images are never uploaded to our servers.</li>
+          <li><strong>Optional Comparison API Requests:</strong> If the optional Affiliate Comparison Backend is configured and enabled, only the queried AliExpress product ID, short product title keywords, destination country code, and currency code are transmitted to fetch matching listings, prices, shipping estimates, and affiliate links. No cookies, user IDs, or personal identifiers are sent.</li>
+        </ul>
       </section>
 
       <section>
         <h2>4. Third-Party Services &amp; Affiliate Disclosure</h2>
-        <p>When the optional comparison backend API is enabled, minimal non-personal query parameters (product ID, product keywords, destination country, and currency) are sent to retrieve current prices, shipping estimates, and affiliate links. Product links opened from API comparison results may include AliExpress affiliate attribution at no extra cost to you.</p>
+        <ul>
+          <li><strong>AliExpress:</strong> When you run a reverse image search from a product or right-clicked image, the image is submitted directly to AliExpress's own image search tool in your browser. When the optional comparison API is active, our backend queries the official AliExpress Open Platform (Affiliates API). Please refer to the <a href="https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html" target="_blank" rel="noopener noreferrer">AliExpress Privacy Policy</a> for how AliExpress handles data on its platform.</li>
+          <li><strong>Affiliate Disclosure:</strong> Product links opened from optional API comparison results may include AliExpress affiliate attribution (<code>promotion_link</code>). If you make a qualifying purchase, the developer may earn a commission at <strong>no additional cost to you</strong>. Affiliate links never alter product prices or sorting order.</li>
+          <li><strong>No Analytics or Advertising Trackers:</strong> This Extension does not use Google Analytics, advertising pixels, or third-party tracking scripts.</li>
+        </ul>
       </section>
 
       <section>
         <h2>5. Data Sharing &amp; Limited Use Compliance</h2>
-        <p>We do not sell, rent, or transfer user data to third parties for advertising, data brokering, or unrelated purposes. The Extension's use and transfer of information received from Chrome APIs adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+        <ul>
+          <li>We <strong>never sell, rent, or trade</strong> any user data to third parties.</li>
+          <li>We do <strong>not</strong> use or transfer data for purposes unrelated to the Extension's single purpose (comparing AliExpress prices and shipping).</li>
+          <li>We do <strong>not</strong> use data for advertising, profiling, creditworthiness, or lending purposes.</li>
+          <li>The use of information received from Google Chrome APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use/" target="_blank" rel="noopener noreferrer">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</li>
+        </ul>
       </section>
 
       <section>
         <h2>6. Data Retention and Deletion</h2>
-        <p>All extension settings remain stored locally in <code>chrome.storage.local</code> only for as long as you keep the Extension installed. You can delete all stored data at any time by clearing extension storage in your browser settings or uninstalling AliCheapest Pro.</p>
+        <ul>
+          <li>Temporary image-search reference data expires automatically after 15 minutes (or immediately when you click the <strong>Clear / مسح</strong> button in the extension panel).</li>
+          <li>Optional backend API responses are cached in memory for up to 5 minutes without personal identifiers to prevent redundant API calls.</li>
+          <li>You can delete all locally stored preferences at any time by clearing the Extension's storage or uninstalling AliCheapest Pro from <code>chrome://extensions</code>.</li>
+        </ul>
       </section>
 
       <section>
         <h2>7. Children's Privacy</h2>
-        <p>AliCheapest Pro is not intended for children under the age of 13, and we do not knowingly collect personal information from children.</p>
+        <p>AliCheapest Pro is a general shopping utility and does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
       </section>
 
       <section>
         <h2>8. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time to reflect improvements or regulatory requirements. Any updates will be published on this page with a revised "Last Updated" date.</p>
+        <p>We may update this Privacy Policy if the Extension's features or data handling practices change. Any updates will be reflected by a new "Last Updated" date at the top of this page.</p>
       </section>
 
       <section>
         <h2>9. Contact</h2>
-        <p>If you have any questions or privacy requests regarding AliCheapest Pro, please contact us at <a href="mailto:youceflhasbellaoui5@gmail.com">youceflhasbellaoui5@gmail.com</a>.</p>
+        <p>If you have any questions or privacy requests regarding AliCheapest Pro, please contact:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:youceflhasbellaoui5@gmail.com">youceflhasbellaoui5@gmail.com</a></li>
+          <li><strong>Project Page:</strong> <a href="https://github.com/alibestprice/alibestprice.github.io" target="_blank" rel="noopener noreferrer">https://github.com/alibestprice/alibestprice.github.io</a></li>
+        </ul>
       </section>
 
       <footer>
