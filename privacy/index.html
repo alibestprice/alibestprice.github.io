@@ -12,7 +12,6 @@
       --muted: #475569;
       --border: #e2e8f0;
       --accent: #ea580c;
-      --accent-soft: #fff7ed;
     }
     * { box-sizing: border-box; }
     body {
@@ -58,26 +57,6 @@
       color: var(--muted);
       font-size: 0.95rem;
       margin: 0 0 1.5rem;
-    }
-    .ar-box {
-      background: var(--accent-soft);
-      border: 1px solid #fed7aa;
-      border-radius: 12px;
-      padding: 1.15rem 1.35rem;
-      margin-bottom: 2rem;
-      direction: rtl;
-      text-align: right;
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    }
-    .ar-box h2 {
-      margin: 0 0 0.45rem;
-      font-size: 1.05rem;
-      color: #9a3412;
-    }
-    .ar-box p {
-      margin: 0;
-      font-size: 0.95rem;
-      color: #431407;
     }
     section {
       margin-bottom: 1.65rem;
@@ -138,11 +117,6 @@
       <h1>Privacy Policy — AliCheapest Pro</h1>
       <p class="updated"><strong>Last Updated:</strong> November 28, 2026</p>
 
-      <div class="ar-box" lang="ar" dir="rtl">
-        <h2>ملخص الخصوصية (بالعربية)</h2>
-        <p>تحترم إضافة <strong>AliCheapest Pro</strong> خصوصيتك بالكامل. نحن لا نجمع أو نخزن أو نبيع أي بيانات شخصية أو سجل تصفح أو بيانات دفع. يتم حفظ الإعدادات وصور المقارنة المؤقتة محليًا على جهازك فقط (<code>chrome.storage.local</code> و<code>chrome.storage.session</code>)، وتُحذف بيانات البحث بالصورة تلقائيًا بعد 15 دقيقة أو فورًا عند الضغط على زر <strong>Clear / مسح</strong>. عند تفعيل واجهة المقارنة الاختيارية، يُرسل معرّف المنتج وكلمات البحث والدولة والعملة المختارة فقط دون أي معرّفات شخصية، وقد تتضمن الروابط إحالة تسويقية (Affiliate) دون أي تكلفة إضافية عليك.</p>
-      </div>
-
       <p>AliCheapest Pro ("the Extension") helps shoppers compare AliExpress product listings by real total cost (item price plus shipping fee) and visual similarity. This Privacy Policy explains exactly what data is processed, how it is stored, and how your privacy is protected.</p>
 
       <section>
@@ -195,7 +169,7 @@
       <section>
         <h2>6. Data Retention and Deletion</h2>
         <ul>
-          <li>Temporary image-search reference data expires automatically after 15 minutes (or immediately when you click the <strong>Clear / مسح</strong> button in the extension panel).</li>
+          <li>Temporary image-search reference data expires automatically after 15 minutes (or immediately when you click the <strong>Clear</strong> button in the extension panel).</li>
           <li>Optional backend API responses are cached in memory for up to 5 minutes without personal identifiers to prevent redundant API calls.</li>
           <li>You can delete all locally stored preferences at any time by clearing the Extension's storage or uninstalling AliCheapest Pro from <code>chrome://extensions</code>.</li>
         </ul>
